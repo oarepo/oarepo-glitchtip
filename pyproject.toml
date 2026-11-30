@@ -13,9 +13,9 @@ authors = [
     { name = "Mirek Simek", email = "miroslav.simek@cesnet.cz" }
 ]
 dependencies = [
-    "oarepo[rdm,tests]>=14.0.0dev0,<15.0.0",
+    "oarepo>=15.0.0b10.dev0,<16",
     "flask-login>=0.6.3,<1.0.0",
-     "sentry-sdk[flask]>=2.35.0,<3.0.0",
+    "sentry-sdk[flask]>=2.35.0,<3.0.0",
 ]
 
 [project.entry-points."invenio_base.apps"]
@@ -44,8 +44,4 @@ tests = [
     "celery",
     "sqlalchemy",
     "redis"
-]
-
-oarepo14=[
-    "oarepo[rdm]>=14,<15",
 ]
